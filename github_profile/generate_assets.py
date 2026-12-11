@@ -49,8 +49,9 @@ BLOCKS = [
     ],
 ]
 
-# Contact badges: (label, color name from COLORS, icon). Icons: email, whatsapp, linkedin.
+# Contact badges: (label, color name from COLORS, icon). Icons: portfolio, email, whatsapp, linkedin.
 BADGES = [
+    ("PORTFOLIO", "text", "portfolio"),
     ("EMAIL", "orange", "email"),
     ("WHATSAPP", "gold", "whatsapp"),
     ("LINKEDIN", "blue", "linkedin"),
@@ -305,6 +306,11 @@ text{{font-family:var(--font);font-size:15px;fill:var(--text)}}
 
 
 ICONS = {
+    "portfolio": (
+        '<circle cx="20" cy="20" r="9" fill="none" stroke="{d}" stroke-width="2"/>'
+        '<ellipse cx="20" cy="20" rx="4" ry="9" fill="none" stroke="{d}" stroke-width="1.6"/>'
+        '<line x1="11" y1="20" x2="29" y2="20" stroke="{d}" stroke-width="1.6"/>'
+    ),
     "email": (
         '<rect x="10" y="13" width="20" height="14" rx="2" fill="none" stroke="{d}" stroke-width="2"/>'
         '<polyline points="10.5,14.5 20,21.5 29.5,14.5" fill="none" stroke="{d}" stroke-width="2" stroke-linejoin="round"/>'
